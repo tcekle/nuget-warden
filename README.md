@@ -100,10 +100,10 @@ nuget-warden --mode central --project-dir ./src
 ## ✅ Example Output
 
 ```bash
-🔍 Scanning src/MyProject/MyProject.csproj...
-❌ Blocked: Moq 4.20.1 in 'MyProject.csproj' (matches '>=4.20.0')
-❌ Blocked: MassTransit 9.1.0 in 'MyProject.csproj' (matches '>=9.0.0')
-🚫 One or more blocked packages found.
+[SCAN] src/MyProject/MyProject.csproj...
+[BLOCKED] Moq 4.20.1 in 'MyProject.csproj' (matches '>=4.20.0')
+[BLOCKED] MassTransit 9.1.0 in 'MyProject.csproj' (matches '>=9.0.0')
+[FAIL] One or more blocked packages found.
 ```
 
 ## 🧪 Recommended Usage in CI
